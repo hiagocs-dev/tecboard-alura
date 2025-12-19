@@ -1,0 +1,42 @@
+@font-face {
+    font-family: "Unbounded";
+    src: url(../);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0E1014;
+    font-family: "Poppins", sans-serif;
+    color: #ffffff;
+}
+
+h1 {
+    font-family: "Unbounded", sans-serif;
+    font-size: 64px;
+}
+
+.cor-roxa {
+    color: #9747FF;
+}
+
+p, a {
+    font-size: 24px;
+} 
+
+p {
+    font-weight: 400;
+}
+
+a {
+    color: #ffffff;
+    font-weight: 600;
+    background-color: #9747FF;
+    padding: 15px 60px;
+    text-decoration: none;
+    border: 1px solid #9747FF;
+    border-radius: 40px;
+}

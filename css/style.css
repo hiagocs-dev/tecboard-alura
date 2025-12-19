@@ -1,0 +1,141 @@
+/*DEFINIÇÃO DE FONTES*/
+
+@font-face {
+    font-family: "Unbounded";
+    src: url(../fonts/Unbounded-Bold.ttf)
+    format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url(../fonts/Poppins-Regular.ttf)
+    format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*RESET*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS DESK */
+
+body {
+    background-color: #0E1014;
+    font-family: "Poppins", sans-serif;
+    color: #ffffff;
+}
+
+header {
+    display: flex;
+    align-items: center;        /* alinha verticalmente */
+    justify-content: space-between; /* um item à esquerda e outro à direita */
+    max-width: 1200px;
+    width: 100%;
+
+    height: 40px;
+    margin: 70px auto;
+}
+
+.mudar-tema {
+    cursor: pointer;
+}
+
+h1 {
+    font-family: "Unbounded", sans-serif;
+    font-size: 64px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.cor-roxa {
+    color: #9747FF;
+}
+
+p {
+    text-align: center;
+    font-size: 24px;
+    margin: 24px auto 0px; 
+    max-width: 792px; 
+}
+
+
+a {
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 600;
+    background-color: #9747FF;
+    text-decoration: none;
+    width: 340px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border-radius: 36px;
+    margin: 40px auto;
+}
+
+a:hover {
+    background-color: #8233E8;  
+}
+
+.celulares {
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0 auto;
+}
+
+/*ESTILO TABLET*/
+
+@media (max-width: 768px) {
+
+    header {
+        max-width: 648px;
+        margin: 60px 60px 0 60px;
+    }
+
+    p {
+        max-width: 648px;
+    }
+
+    .celulares {
+        width: 659.5px;
+    }
+}
+
+@media (max-width: 375px){
+
+    header {
+        max-width: 342px;
+        margin: 32px 16px 0 16px;
+    }
+    
+    h1 {
+        font-size: 40px;
+    }
+    
+    p {
+        font-size: 20px;
+        max-width: 341px;
+    }
+
+    a {
+        max-width: 251px;
+        font-size: 20px;
+    }
+
+    .celulares {
+        width: 341px;
+        height: 230px;
+    }
+
+}
